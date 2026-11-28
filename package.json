@@ -1,0 +1,12 @@
+{
+  "name": "gic-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GIC — მინის დამცავი ფირები. სტატიკური ორენოვანი საიტი Pages CMS-ით.",
+  "scripts": {
+    "build": "node src/build.js",
+    "preview": "node src/build.js && npx serve dist"
+  },
+  "engines": { "node": ">=20" },
+  "optionalDependencies": { "sharp": "^0.35.0" }
+}

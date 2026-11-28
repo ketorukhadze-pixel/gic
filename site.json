@@ -1,0 +1,399 @@
+{
+  "strings": {
+    "home": {
+      "ka": "მთავარი",
+      "en": "Home"
+    },
+    "services": {
+      "ka": "მომსახურება",
+      "en": "Services"
+    },
+    "films": {
+      "ka": "დამცავი ფირები",
+      "en": "Window films"
+    },
+    "projects": {
+      "ka": "შესრულებული პროექტები",
+      "en": "Completed projects"
+    },
+    "news": {
+      "ka": "სიახლეები",
+      "en": "News"
+    },
+    "contact": {
+      "ka": "კონტაქტი",
+      "en": "Contact"
+    },
+    "hero_title": {
+      "ka": "მინის დამცავი ფირები",
+      "en": "Window protection films"
+    },
+    "hero_text": {
+      "ka": "ევროპული ბრენდების ოფიციალური წარმომადგენელი საქართველოში 2013 წლიდან. იმპორტი და მონტაჟი სერტიფიცირებული ტექნიკოსების მიერ.",
+      "en": "Official representative of leading European window film brands in Georgia since 2013. Import and installation by certified technicians."
+    },
+    "hero_cta": {
+      "ka": "დაგვიკავშირდით",
+      "en": "Contact us"
+    },
+    "hero_cta2": {
+      "ka": "ნახეთ პროექტები",
+      "en": "See our projects"
+    },
+    "stat_year": {
+      "ka": "დაარსების წელი",
+      "en": "Founded"
+    },
+    "stat_projects": {
+      "ka": "შესრულებული პროექტი",
+      "en": "Completed projects"
+    },
+    "stat_countries": {
+      "ka": "ევროპული ბრენდის ქვეყანა",
+      "en": "European brand countries"
+    },
+    "about_eyebrow": {
+      "ka": "ჩვენს შესახებ",
+      "en": "About us"
+    },
+    "about_title": {
+      "ka": "GIC — ფირები, რომლებიც მინას იცავს",
+      "en": "GIC — films that protect your glass"
+    },
+    "brands_label": {
+      "ka": "წარმოვადგენთ ბრენდებს:",
+      "en": "Brands from:"
+    },
+    "films_eyebrow": {
+      "ka": "პროდუქტები",
+      "en": "Products"
+    },
+    "films_title": {
+      "ka": "დამცავი ფირების სახეობები",
+      "en": "Types of window film"
+    },
+    "services_eyebrow": {
+      "ka": "რას ვაკეთებთ",
+      "en": "What we do"
+    },
+    "services_title": {
+      "ka": "მომსახურების ჩამონათვალი",
+      "en": "Our services"
+    },
+    "projects_eyebrow": {
+      "ka": "პორტფოლიო",
+      "en": "Portfolio"
+    },
+    "all_projects": {
+      "ka": "ყველა პროექტი",
+      "en": "All projects"
+    },
+    "all_news": {
+      "ka": "ყველა სიახლე",
+      "en": "All news"
+    },
+    "read_more": {
+      "ka": "გაიგე მეტი",
+      "en": "Learn more"
+    },
+    "cta_title": {
+      "ka": "გჭირდებათ დამცავი ფირი?",
+      "en": "Need window film?"
+    },
+    "cta_text": {
+      "ka": "დაგვირეკეთ ან მოგვწერეთ — შეგირჩევთ თქვენს ობიექტზე შესაფერის ფირს.",
+      "en": "Call or write to us — we will help you choose the right film for your building."
+    },
+    "phone": {
+      "ka": "ტელეფონი",
+      "en": "Phone"
+    },
+    "email": {
+      "ka": "ელ-ფოსტა",
+      "en": "Email"
+    },
+    "address": {
+      "ka": "მისამართი",
+      "en": "Address"
+    },
+    "open_map": {
+      "ka": "რუკაზე ნახვა",
+      "en": "Open in Maps"
+    },
+    "client": {
+      "ka": "დამკვეთი",
+      "en": "Client"
+    },
+    "area": {
+      "ka": "ფართობი",
+      "en": "Area"
+    },
+    "film_type": {
+      "ka": "ფირის ტიპი",
+      "en": "Film type"
+    },
+    "year": {
+      "ka": "წელი",
+      "en": "Year"
+    },
+    "m2": {
+      "ka": "მ²",
+      "en": "m²"
+    },
+    "other_projects": {
+      "ka": "სხვა პროექტები",
+      "en": "More projects"
+    },
+    "not_found": {
+      "ka": "გვერდი ვერ მოიძებნა",
+      "en": "Page not found"
+    },
+    "not_found_text": {
+      "ka": "ასეთი გვერდი არ არსებობს. დაბრუნდით მთავარ გვერდზე.",
+      "en": "This page does not exist. Go back to the home page."
+    },
+    "no_posts": {
+      "ka": "ჯერ არაფერია გამოქვეყნებული.",
+      "en": "Nothing published yet."
+    },
+    "menu": {
+      "ka": "მენიუ",
+      "en": "Menu"
+    },
+    "rights": {
+      "ka": "ყველა უფლება დაცულია.",
+      "en": "All rights reserved."
+    },
+    "company": {
+      "ka": "შპს „ჯი აი სი“",
+      "en": "GIC LLC"
+    },
+    "footer_about": {
+      "ka": "მინის დამცავი ფირების წამყვანი ევროპული ბრენდების ოფიციალური წარმომადგენელი საქართველოში. 2022 წლიდან — MEP სისტემების პროექტირება და მონტაჟი.",
+      "en": "Official representative of leading European window film brands in Georgia. Since 2022 — MEP systems design and installation."
+    },
+    "pages": {
+      "ka": "გვერდები",
+      "en": "Pages"
+    },
+    "brands_title": {
+      "ka": "ბრენდები, რომლებსაც წარმოვადგენთ",
+      "en": "Brands we represent"
+    },
+    "since": {
+      "ka": "2013 წლიდან",
+      "en": "Since 2013"
+    },
+    "gallery": {
+      "ka": "ფოტოები",
+      "en": "Photos"
+    },
+    "films_intro": {
+      "ka": "GIC გთავაზობთ ევროპული ბრენდების — HAVERKAMP და OPALFILM — მინის ფირებს ნებისმიერი ამოცანისთვის: უსაფრთხოება, ენერგოდაზოგვა, მზისგან დაცვა, დეკორი.",
+      "en": "GIC supplies and installs window films from European brands HAVERKAMP and OPALFILM for every need: security, energy saving, sun control and decoration."
+    },
+    "services_intro": {
+      "ka": "ფირების მონტაჟის გარდა, 2022 წლიდან ვაპროექტებთ და ვამონტაჟებთ შენობის საინჟინრო (MEP) სისტემებს.",
+      "en": "Alongside window film installation, since 2022 we design and install building engineering (MEP) systems."
+    },
+    "contact_intro": {
+      "ka": "დაგვიკავშირდით ფირის შერჩევის, ფასისა და მონტაჟის ვადების შესახებ.",
+      "en": "Get in touch about film selection, pricing and installation timelines."
+    },
+    "projects_intro": {
+      "ka": "ობიექტები, სადაც GIC-მა დამცავი და ენერგოდამზოგავი ფირები დაამონტაჟა.",
+      "en": "Buildings where GIC has installed security, energy-saving and sun-control films."
+    },
+    "news_intro": {
+      "ka": "კომპანიის სიახლეები.",
+      "en": "Company news."
+    }
+  },
+  "films": [
+    {
+      "slug": "smart",
+      "ka": "ჭკვიანი შუშის ფირი (ClickFilm)",
+      "en": "Smart glass film (ClickFilm)",
+      "desc_ka": "ელექტრო ფირი, რომელიც ღილაკით ან პულტით გამჭვირვალედან გაუმჭვირვალეზე გადადის. იდეალურია საკონფერენციო ოთახებისა და ოფისის ტიხრებისთვის.",
+      "desc_en": "Electric film that switches from clear to opaque at the touch of a button or remote — ideal for meeting rooms and office partitions."
+    },
+    {
+      "slug": "energy",
+      "ka": "ენერგოდამზოგავი ფირები",
+      "en": "Energy-saving films",
+      "desc_ka": "ამცირებს ზამთარში სითბოს დანაკარგს და ზაფხულში გადახურებას — ნაკლები ხარჯი გათბობასა და გაგრილებაზე.",
+      "desc_en": "Reduces heat loss in winter and overheating in summer, cutting heating and cooling costs."
+    },
+    {
+      "slug": "antitheft",
+      "ka": "ქურდობის და შუშის გატეხვის საწინააღმდეგო ფირები",
+      "en": "Anti-burglary films",
+      "desc_ka": "ამაგრებს მინას და ართულებს მის გატეხვას და შეღწევას.",
+      "desc_en": "Reinforces glass and makes break-ins much harder."
+    },
+    {
+      "slug": "shatter",
+      "ka": "შუშის მსხვრევის საწინააღმდეგო ფირი",
+      "en": "Anti-shatter film",
+      "desc_ka": "დამსხვრევისას მინის ნამსხვრევებს ადგილზე აკავებს და იცავს ადამიანებს დაზიანებისგან.",
+      "desc_en": "Holds glass fragments in place if the glass breaks, protecting people from injury."
+    },
+    {
+      "slug": "decor",
+      "ka": "დეკორაციული ფირები",
+      "en": "Decorative films",
+      "desc_ka": "მქრქალი, ფერადი და ნახატიანი ფირები ინტერიერისა და ბრენდინგისთვის.",
+      "desc_en": "Frosted, coloured and patterned films for interiors and branding."
+    },
+    {
+      "slug": "sun",
+      "ka": "მზისგან დამცავი ფირები",
+      "en": "Sun-control films",
+      "desc_ka": "ბლოკავს სითბოს და ულტრაიისფერ სხივებს, ამცირებს ბრწყინვას და იცავს ავეჯს გახუნებისგან.",
+      "desc_en": "Blocks heat and UV, reduces glare and protects furnishings from fading."
+    },
+    {
+      "slug": "bird",
+      "ka": "ფრინველებისგან დამცავი ფირები",
+      "en": "Bird-safety films",
+      "desc_ka": "მინას ფრინველებისთვის ხილულს ხდის და ამცირებს შეჯახებებს.",
+      "desc_en": "Makes glass visible to birds and reduces collisions."
+    },
+    {
+      "slug": "radiation",
+      "ka": "რადიაციისგან დამცავი ფირები",
+      "en": "Radiation-shielding films",
+      "desc_ka": "ამცირებს მავნე ელექტრომაგნიტური გამოსხივების შეღწევას შენობაში.",
+      "desc_en": "Reduces harmful electromagnetic radiation entering the building."
+    },
+    {
+      "slug": "facade",
+      "ka": "საფასადე ფირები",
+      "en": "Façade films",
+      "desc_ka": "გარე გამოყენების გამძლე ფირები შენობის ფასადისთვის — სითბოსგან და UV სხივებისგან დაცვა.",
+      "desc_en": "Durable exterior films for building façades — heat and UV protection."
+    },
+    {
+      "slug": "antispy",
+      "ka": "მოსმენის საწინააღმდეგო ფირები",
+      "en": "Anti-eavesdropping films",
+      "desc_ka": "იცავს ოფისს ფანჯრიდან დისტანციური მოსმენისგან და მონაცემების გაჟონვისგან.",
+      "desc_en": "Protects offices against remote eavesdropping through windows."
+    },
+    {
+      "slug": "vandal",
+      "ka": "ვანდალიზმის საწინააღმდეგო ფირები",
+      "en": "Anti-graffiti films",
+      "desc_ka": "იცავს მინას ნაკაწრებისა და გრაფიტისგან; დაზიანებული ფირი მარტივად იცვლება.",
+      "desc_en": "Protects glass from scratches and graffiti; damaged film is easily replaced."
+    }
+  ],
+  "services": [
+    {
+      "ka": "ენერგოეფექტური და უსაფრთხოების ფირების მონტაჟი",
+      "en": "Installation of energy-efficient and security films"
+    },
+    {
+      "ka": "MEP პროექტირება (შიდა საინჟინრო ქსელები)",
+      "en": "MEP design (internal engineering networks)"
+    },
+    {
+      "ka": "გათბობის, გაგრილებისა და ვენტილაციის სისტემების მონტაჟი (HVAC)",
+      "en": "Heating, cooling and ventilation (HVAC) installation"
+    },
+    {
+      "ka": "ელექტროობისა და სუსტი დენების სისტემების ინსტალაცია",
+      "en": "Electrical and low-current systems installation"
+    },
+    {
+      "ka": "სახანძრო უსაფრთხოების სისტემების მოწყობა",
+      "en": "Fire safety systems"
+    },
+    {
+      "ka": "წყლის ლითონის საცავებისა და რეზერვუარების მონტაჟი",
+      "en": "Metal water tanks and reservoirs installation"
+    }
+  ],
+  "about": {
+    "ka": [
+      "GIC 2013 წელს დაარსდა და მინის დამცავი ფირების წამყვანი ევროპული ბრენდების ოფიციალური წარმომადგენელია საქართველოში.",
+      "კომპანია უზრუნველყოფს როგორც პროდუქციის იმპორტს, ისე მის მონტაჟს სპეციალურად გადამზადებული, სერტიფიცირებული ტექნიკოსების მიერ.",
+      "2022 წლიდან კომპანიის საქმიანობას MEP სისტემების პროექტირება და მონტაჟი დაემატა."
+    ],
+    "en": [
+      "GIC was founded in 2013 and is the official representative of leading European window film brands in Georgia.",
+      "We handle both the import of the products and their installation by specially trained, certified technicians.",
+      "Since 2022 our work also includes the design and installation of MEP systems."
+    ]
+  },
+  "countries": {
+    "ka": [
+      "გერმანია",
+      "იტალია",
+      "ესპანეთი",
+      "თურქეთი"
+    ],
+    "en": [
+      "Germany",
+      "Italy",
+      "Spain",
+      "Turkey"
+    ]
+  },
+  "brands": [
+    [
+      "haverkamp",
+      "HAVERKAMP"
+    ],
+    [
+      "opalfilm",
+      "OPALFILM"
+    ],
+    [
+      "sabiana",
+      "SABIANA"
+    ],
+    [
+      "ilurco",
+      "ILURCO"
+    ],
+    [
+      "norma",
+      "Norma"
+    ],
+    [
+      "aydin",
+      "AYDIN"
+    ]
+  ],
+  "contact": {
+    "phone": "+995 592 68 57 57",
+    "email": "info@gic.com.ge",
+    "address": {
+      "ka": "ი. ჭავჭავაძის გამზ. #30, თბილისი",
+      "en": "30 I. Chavchavadze Ave, Tbilisi"
+    },
+    "map": "https://maps.app.goo.gl/XN43CipzVdFyaz689",
+    "facebook": "",
+    "instagram": ""
+  },
+  "news": [
+    {
+      "date": "2026",
+      "title": {
+        "ka": "უსაფრთხოების ფირების ინსტალაციის სერტიფიკატი განახლდა",
+        "en": "Security film installation certificate renewed"
+      },
+      "body": {
+        "ka": [
+          "შპს „ჯი აი სი“-მ 2026 წელს კვლავ განაახლა უსაფრთხოების ფირების ინსტალაციის სერტიფიკატი.",
+          "ჩვენმა გუნდმა გაიარა სპეციალური გადამზადების კურსი, რაც გვაძლევს ოფიციალურ უფლებას, განვახორციელოთ ნებისმიერი სირთულის უსაფრთხოების ფირების მონტაჟი უმაღლესი სტანდარტების დაცვით."
+        ],
+        "en": [
+          "In 2026 GIC LLC renewed its security film installation certificate.",
+          "Our team completed a dedicated training course, which officially qualifies us to install security films of any complexity to the highest standards."
+        ]
+      }
+    }
+  ]
+}
