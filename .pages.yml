@@ -1,0 +1,56 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: projects
+    label: პროექტები
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - name: title_ka
+        label: სათაური (ქართ.)
+        type: string
+        required: true
+      - name: title_en
+        label: Title (English)
+        type: string
+      - name: date
+        label: თარიღი (ახალი პროექტები საიტზე პირველად ჩანს)
+        type: date
+      - name: image
+        label: მთავარი ფოტო
+        type: image
+      - name: description_ka
+        label: აღწერა (ქართ.)
+        type: text
+      - name: description_en
+        label: Description (English)
+        type: text
+      - name: film_type_ka
+        label: ფირის ტიპი (ქართ.)
+        type: string
+      - name: film_type_en
+        label: Film type (English)
+        type: string
+      - name: area
+        label: ფართობი, მ² (მხოლოდ რიცხვი)
+        type: string
+      - name: client
+        label: დამკვეთი
+        type: string
+      - name: year
+        label: წელი
+        type: string
+      - name: gallery
+        label: დამატებითი ფოტოები
+        type: image
+        list: true
+      - name: slug
+        label: ბმული (ლათინურად, არასავალდებულო)
+        type: string
+      - name: hidden
+        label: დამალვა საიტიდან
+        type: boolean
